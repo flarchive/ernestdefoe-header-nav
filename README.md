@@ -2,7 +2,7 @@
 
 > **Read-only archive of released versions of ernestdefoe/header-nav.** Not for installation: use [Packagist](https://packagist.org/packages/ernestdefoe/header-nav) or the [upstream repository](https://github.com/ernestdefoe/header-nav).
 
-**0** versions archived · Latest: [`1.8.3`](https://github.com/flarchive/ernestdefoe-header-nav/tree/archive/v1.8.3) · License: `MIT` · Flarum: `^2.0`
+**0** versions archived · Latest: [`1.8.4`](https://github.com/flarchive/ernestdefoe-header-nav/tree/archive/v1.8.4) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
